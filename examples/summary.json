@@ -1,0 +1,26 @@
+{
+  "input_rows": 20,
+  "accepted_rows": 17,
+  "rejected_rows": 3,
+  "expected_interval_seconds": 60,
+  "issue_counts": {
+    "invalid_row": 2,
+    "duplicate": 1,
+    "cadence_gap": 2,
+    "outlier": 2
+  },
+  "sensors": [
+    {
+      "sensor_id": "fan-b",
+      "accepted_readings": 8,
+      "median_temperature_c": 25.1,
+      "median_vibration_mm_s": 0.8
+    },
+    {
+      "sensor_id": "pump-a",
+      "accepted_readings": 9,
+      "median_temperature_c": 30.2,
+      "median_vibration_mm_s": 1.0
+    }
+  ]
+}
